@@ -24,7 +24,11 @@
     <section class="features-section">
       <div class="features-container">
         
-        
+     <video controls>
+ <source 
+ src="https://www.facebook.com/Creative.Design012/videos/product-promo-short-video-adhaving-a-short-video-presentation-of-your-product-is/1183918752392419/?locale=ms_MY.mp4 " type="video/mp4" />
+ Browser kamu tidak mendukung pemutaran video.
+ </video>   
             
 
         
@@ -51,10 +55,18 @@
 /* 1. CSS Bagian Hero */
 .hero-section {
   /* Kombinasi warna gradasi khas kelompok (Violet ke Teal) */
-  background: linear-gradient(135deg, #6060f585 0%, #4be4ff 100%);
+  background-image: url('https://elshinta.com/asset/upload/article/2023/september/8628_ELSHINTADOTCOM_20230925_gesat-2.jpg');
   padding: 100px 20px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   text-align: center;
   color: #ffffff;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
 .hero-content {
@@ -166,4 +178,13 @@
     width: 100%;
   }
 }
+video {
+ margin-top: 10px;
+ border-radius: 10px;
+ display: block;
+ width: auto;
+ height: auto;
+ 
+}
+
 </style>
