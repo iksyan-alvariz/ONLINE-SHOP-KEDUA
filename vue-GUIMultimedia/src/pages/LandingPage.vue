@@ -23,10 +23,14 @@
     <!-- 2. Bagian Fitur -->
     <section class="features-section">
       <div class="features-container">
+
         
+
+
+
      <video controls>
  <source 
- src="https://www.facebook.com/Creative.Design012/videos/product-promo-short-video-adhaving-a-short-video-presentation-of-your-product-is/1183918752392419/?locale=ms_MY.mp4 " type="video/mp4" />
+ src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
  Browser kamu tidak mendukung pemutaran video.
  </video>   
             
@@ -184,7 +188,7 @@ video {
  display: block;
  width: auto;
  height: auto;
- 
+ display: block;
 }
 
 </style>

@@ -51,7 +51,7 @@ function tutupPreview() {
 }
 // --- bagian baru: efek suara ---
 function tambahKeKeranjang(nama) {
- const suara = new Audio('/audio/notifikasi.mp3')
+ const suara = new Audio('naikin-pop-up-something-160353.mp3')
  suara.play('')
  alert(`${nama} ditambahkan ke keranjang!`)
 }
