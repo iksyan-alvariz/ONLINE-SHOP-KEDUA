@@ -5,6 +5,7 @@ const tahun = new Date().getFullYear()
  <hr />
  <footer>
  <small>&copy; {{ 2026 }} 𝔖𝔶𝔫𝔞𝔫 𝔖𝔥𝔬𝔭 𝔖𝔞𝔰𝔲𝔞𝔩 — Onlineshop
-Sekolah</small>
- </footer>
+Sekolah
+</small>
+</footer>
 </template>
