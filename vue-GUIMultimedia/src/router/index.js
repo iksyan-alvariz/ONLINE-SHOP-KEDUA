@@ -1,5 +1,4 @@
 import { createRouter, createWebHistory } from 'vue-router'
-import HomeView from'../views/HomeView.vue'
 import LandingPage from '../pages/LandingPage.vue'
 import ProductPage from '../pages/ProductPage.vue'
 import AboutPage from '../pages/AboutPage.vue'

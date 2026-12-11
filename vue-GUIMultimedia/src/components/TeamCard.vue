@@ -23,7 +23,7 @@ defineProps(['nama', 'jabatan', 'inisial'])
   width: 64px;
   height: 64px;
   border-radius: 50%;
-  background-color: hsl(0, 0%, 0%);
+  background-color: #0b0b0b;
   color: rgb(236, 237, 239);
   font-size: 20px;
   font-weight: bold;
